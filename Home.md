@@ -17,39 +17,23 @@ Doctor spolu s Rose byl zajat Daleckou flotilou. Úkolem v této hře je osvobod
 
 ## Příkazy
 
-1. jdi prostor
+1. jdi prostor - příkaz pro přesun do sousedního prostoru
 
- • příkaz pro přesun do sousedního prostoru
+2. seber věc - příkaz pro sebrání věci a její vložení do inventáře (pokud není inventář plný)
 
-2. seber věc
+              - pozn. některé věci nejdou sebrat
 
- • příkaz pro sebrání věci a její vložení do inventáře (pokud není inventář plný)
+3. použij věc - příkaz pro použití věci která je v inventáři.
 
- • pozn. některé věci nejdou sebrat
+4. dej věc postava - příkaz pro předání věci osobě pokud nabízený předmět máte v košíku a daná postava jej chce
 
-3. použij věc
+5. polož věc - příkaz pro odebrání nepotřebné věci z batohu a její umístění na zem aktuální místnosti
 
- • příkaz pro použití věci která je v inventáři.
+6. prozkoumat prostor - příkaz pro zjištění věcí, které jsou v prostoru nebo v košíku
 
-4. dej věc postava
+7. help - příkaz vypíše nápovědu a seznam platných příkazů
 
- • příkaz pro předání věci osobě pokud nabízený předmět máte v košíku a daná postava jej chce
-
-5. polož věc
-
- • příkaz pro odebrání nepotřebné věci z batohu a její umístění na zem aktuální místnosti
-
-6. prozkoumat prostor
-
- • příkaz pro zjištění věcí, které jsou v prostoru nebo v košíku
-
-7. help
-
- • příkaz vypíše nápovědu a seznam platných příkazů
-
-8. konec
-
- • příkaz na ukončení hry
+8. konec - příkaz na ukončení hry
 
 ### Jak vyhrát
 
@@ -75,4 +59,4 @@ Doctor spolu s Rose byl zajat Daleckou flotilou. Úkolem v této hře je osvobod
 
 * TARDIS = happy end
 
-Pozn. Toto je asi nejrychlejší cesta avšak není jediná
+> Pozn. Toto je asi nejrychlejší cesta avšak není jediná
