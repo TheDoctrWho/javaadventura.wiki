@@ -11,66 +11,68 @@ Doctor spolu s Rose byl zajat Daleckou flotilou. Úkolem v této hře je osvobod
 
 ### Jak hru spustit
 
-• pomocí metody main ve třídě start
+• pomocí metody **main** ve třídě start
 
-• pomocí příkazové řádky java -Dfile.encoding=UTF8 -jar adventura_holm17.jar
-Příkazy
+• pomocí příkazové řádky `java -Dfile.encoding=UTF8 -jar adventura_holm17.jar`
 
-1) jdi prostor
+## Příkazy
 
-• příkaz pro přesun do sousedního prostoru
+1. jdi prostor
 
-2) seber věc
+ • příkaz pro přesun do sousedního prostoru
 
-• příkaz pro sebrání věci a její vložení do inventáře (pokud není inventář plný)
+2. seber věc
 
-• pozn. některé věci nejdou sebrat
+ • příkaz pro sebrání věci a její vložení do inventáře (pokud není inventář plný)
 
-3) použij věc
+ • pozn. některé věci nejdou sebrat
 
-• příkaz pro použití věci která je v inventáři.
+3. použij věc
 
-4) dej věc postava
+ • příkaz pro použití věci která je v inventáři.
 
-• příkaz pro předání věci osobě pokud nabízený předmět máte v košíku a daná postava jej chce
+4. dej věc postava
 
-5) polož věc
+ • příkaz pro předání věci osobě pokud nabízený předmět máte v košíku a daná postava jej chce
 
-• příkaz pro odebrání nepotřebné věci z batohu a její umístění na zem aktuální místnosti
+5. polož věc
 
-6) prozkoumat prostor
+ • příkaz pro odebrání nepotřebné věci z batohu a její umístění na zem aktuální místnosti
 
-• příkaz pro zjištění věcí, které jsou v prostoru nebo v košíku
+6. prozkoumat prostor
 
-7) help
+ • příkaz pro zjištění věcí, které jsou v prostoru nebo v košíku
 
-• příkaz vypíše nápovědu a seznam platných příkazů
+7. help
 
-8) konec
+ • příkaz vypíše nápovědu a seznam platných příkazů
 
-• příkaz na ukončení hry
+8. konec
+
+ • příkaz na ukončení hry
+
 ### Jak vyhrát
 
-• start = Dálecká loď
+* start = Dálecká loď
 
-• Sebrat Dalecké noviny hned na začátku
+* Sebrat Dalecké noviny hned na začátku
 
-• Chodba k vězení – Sec – chce noviny kvůli novinkám o jeho kultu (aby zjistil jak moc to projeli v empire state), dá mapu chodeb k můstku -> cesta bez mapy = zajetí a smrt
+* Chodba k vězení – Sec – chce noviny kvůli novinkám o jeho kultu (aby zjistil jak moc to projeli v empire state), dá mapu chodeb k můstku -> cesta bez mapy = zajetí a smrt
 
-• Chodba k vězení – zde sebrat páčidlo pro Oswin
+* Chodba k vězení – zde sebrat páčidlo pro Oswin
 
-• Zbrojnice – Oswin Oswald – chce páčidlo aby mohla utéct – netuší že je dálek po zjištení kdo dooprady je pomůže doktorovi
+* Zbrojnice – Oswin Oswald – chce páčidlo aby mohla utéct – netuší že je dálek po zjištení kdo dooprady je pomůže doktorovi
 
-• Zbrojnice – sebrat Šroubovák (sonický)
+* Zbrojnice – sebrat Šroubovák (sonický)
 
-• Vězení – Zde je uvězněná Rose, je třeba ji zachránit za pomoci šroubováku
+* Vězení – Zde je uvězněná Rose, je třeba ji zachránit za pomoci šroubováku
 
-• Chodby k můstku – projít za pomoci mapy
+* Chodby k můstku – projít za pomoci mapy
 
-• Rozcestí u můstku a skladu – porazit daleka lstí za pomoci šroubováku dá vám radu jít do skladu ne na můstek kde čeká Davros
+* Rozcestí u můstku a skladu – porazit daleka lstí za pomoci šroubováku dá vám radu jít do skladu ne na můstek kde čeká Davros
 
-• Sklad – použít TARDIS
+* Sklad – použít TARDIS
 
-• TARDIS = happy end
+* TARDIS = happy end
 
 Pozn. Toto je asi nejrychlejší cesta avšak není jediná
